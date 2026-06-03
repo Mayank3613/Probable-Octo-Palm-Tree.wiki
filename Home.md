@@ -8,25 +8,25 @@ Welcome to the official documentation for **Probable-Octo-Palm-Tree** — an adv
 
 ## Core Documentation
 
-* [[Project Overview](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#project-overview)](#project-overview)
-* [[System Architecture](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#system-architecture)](#system-architecture)
-* [[Project Structure](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#project-structure)](#project-structure)
-* [[Technology Stack](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#technology-stack)](#technology-stack)
-* [[Installation Guide](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#installation-guide)](#installation-guide)
-* [[Startup Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#startup-workflow)](#startup-workflow)
-* [[Core Components](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#core-components)](#core-components)
-* [[Telemetry Pipeline](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#telemetry-pipeline)](#telemetry-pipeline)
-* [[Threat Detection Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#threat-detection-workflow)](#threat-detection-workflow)
-* [[API Documentation](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#api-documentation)](#api-documentation)
-* [[Browser Extension](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#browser-extension)](#browser-extension)
-* [[Dashboard System](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#dashboard-system)](#dashboard-system)
-* [[Local Agent](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#local-agent)](#local-agent)
-* [[AI & Attribution Engine](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#ai--attribution-engine)](#ai--attribution-engine)
-* [[Security Features](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#security-features)](#security-features)
-* [[Development Standards](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#development-standards)](#development-standards)
-* [[Contribution Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#contribution-workflow)](#contribution-workflow)
-* [[Troubleshooting](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#troubleshooting)](#troubleshooting)
-* [[Roadmap](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#roadmap)](#roadmap)
+* [[Project Overview](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#project-overview)]]
+* [[System Architecture](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#system-architecture)]]
+* [[Project Structure](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#project-structure)]]
+* [[Technology Stack](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#technology-stack)]]
+* [[Installation Guide](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#installation-guide)]]
+* [[Startup Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#startup-workflow)]]
+* [[Core Components](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#core-components)]]
+* [[Telemetry Pipeline](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#telemetry-pipeline)]]
+* [[Threat Detection Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#threat-detection-workflow)]]
+* [[API Documentation](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#api-documentation)]]
+* [[Browser Extension](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#browser-extension)]]
+* [[Dashboard System](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#dashboard-system)]]
+* [[Local Agent](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#local-agent)]]
+* [[AI & Attribution Engine](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#ai--attribution-engine)]]
+* [[Security Features](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#security-features)]]
+* [[Development Standards](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#development-standards)]]
+* [[Contribution Workflow](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#contribution-workflow)]]
+* [[Troubleshooting](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#troubleshooting)]]
+* [[Roadmap](https://chatgpt.com/c/6a203b8b-fb68-8321-b6b0-69404713f3fa#roadmap)]]
 
 ---
 
